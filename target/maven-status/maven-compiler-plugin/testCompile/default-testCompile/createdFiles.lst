@@ -1,0 +1,3 @@
+br\com\allecardoso\javalogin\service\UsuarioServiceTest.class
+br\com\allecardoso\javalogin\controller\UsuarioControllerIT.class
+br\com\allecardoso\javalogin\ContextLoadsTest.class

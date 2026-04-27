@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.com.allecardoso.javalogin.ContextLoadsTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 42.61 s -- in br.com.allecardoso.javalogin.ContextLoadsTest
