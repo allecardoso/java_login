@@ -27,5 +27,5 @@ src/main/java/br/com/allecardoso/javalogin
 ```
 
 ## 👨‍💻 Autor
-Alexandre Cardoso
+Alexandre Santos Cardoso
 "# java_login" 
